@@ -1,0 +1,6 @@
+{
+  "name": "Shivanshu Fitness",
+  "description": "Gym Management System for member records, plans, daily IST attendance, INR payments, dues, reports, and role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
